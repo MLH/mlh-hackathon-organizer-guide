@@ -63,6 +63,15 @@ If your venue lacks in some areas but is hosted on campus, you may be able to wo
 * If you don't have access to the venue's fuse box, talk to the school's electricians to see if you can get special access or have one of them on site/on call.
 * If you don't have enough extension cords or power strips, other organizations on campus may have them and be willing to lend them out. e.g. the organization that runs your school's career fair.
 
+#### Plan your hackathon Wi-Fi with IT
+
+Before booking, talk to your school’s Office of Information Technology (OIT) or the venue’s IT team. Share your peak headcount, the rooms you’ll use, and what hackers will do online, including cloning repositories, downloading packages and container images, using cloud APIs, and uploading projects and demos. Include visitors who won’t have campus credentials.
+
+* **Internet bandwidth.** Start with 1–2 Mbps per attendee as a planning estimate. For 300 attendees, budget roughly 300–600 Mbps. Ask IT how much download and upload capacity your event can actually use, whether it’s shared with other groups, and whether big downloads or submission-time uploads warrant more capacity.
+* **Wi-Fi and wired connections.** Ask IT to size and place multiple centrally managed access points for the number of devices expected in each room, especially where everyone gathers. Confirm that the switches and wired uplinks can handle the combined traffic. Reserve and test wired Ethernet at the stage for demos and livestreaming.
+* **Guest access and ports.** Test the guest network with a device that has no campus credentials. Check sign-in, session timeouts, and whether IT has enough DHCP addresses for the expected devices. Confirm access to Git hosting, package registries, cloud APIs, and submission tools over HTTPS (TCP 443). Ask whether outbound SSH (TCP 22) is available if a workshop needs it. Git over HTTPS is an option if SSH is restricted. Give IT the specific destinations and ports for any workshop tools or demo services that need special access.
+* **Testing and support.** Before the event, walk through the main rooms with IT and test guest sign-in, a repo clone, a package download, a sample upload, and the stage Ethernet. Get an on-call contact who can help during the event, including overnight if applicable.
+
 ### Ask About Venue Requirements and Restrictions
 
 Most venues come with their own specific list of rules and required fees. In addition to confirming what your venue provides, a few questions to ask during your initial meeting with the venue bookers include:
