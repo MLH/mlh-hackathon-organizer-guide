@@ -4,7 +4,7 @@ Hackathon portals are one of the most important needs for any hackathon to get t
 
 Hackathon portals provide separate pages for judges to look over the different details of the project, providing hackers with a page where they can fill in details and publish their projects in front of the world! They allow hackers to show off their projects after the event, and show which projects won the different prizes at an event. Other than that, various tools and services these portals provide are a great way to enhance the overall hacking and organizing experience for everyone involved. They provide clear prize lists, can be utilized to help with judging, and more!
 
-While there are a ton of different platforms to use for judging, Devpost is the most common at MLH Hackathons.
+While there are a ton of different platforms to use for judging, [Devpost](https://devpost.com/) is the most common at MLH Hackathons. [Devfolio](https://devfolio.co/) is commonly used by hackathons in India. Teams also may consider collecting submission on [Kaggle Competitions](https://www.kaggle.com/competitions).
 
 {% content-ref url="using-devpost.md" %}
 [using-devpost.md](using-devpost.md)
