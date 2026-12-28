@@ -30,4 +30,5 @@ Student Hackathon Organizers have been building software to make managing their 
 
 * [Devpost Expo / Table Number App](https://github.com/nealrs/expo) - An expo / table numbers app for your Devpost hackathon. Updated via **CSV** and built using **HTML/CSS/JS**.
 * [Gavel](https://github.com/anishathalye/gavel) - A hackathon judging system that uses fancy math to get great results. Built using **Python/Flask** by the HackMIT team.
+* [HackJury](https://github.com/b5x0/hackjury) - A self-hosted submission and judging app. Judges score weighted criteria from a private link, and the leaderboard can correct for strict or generous judges. Built using **Node.js** and SQLite.
 
